@@ -1,0 +1,37 @@
+.product-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-width: 420px;
+  padding: 0px 0px 20px 0px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.product-card h3 {
+  font-size: 1rem;
+  margin: 20px 20px;
+}
+
+.product-card p {
+  font-size: 0.875rem;
+  color: #666;
+  min-height: 40px;
+  margin: 20px;
+}
+
+.product-card strong {
+  color: #000;
+  font-size: 1.1rem;
+  margin: 20px 5px;
+}

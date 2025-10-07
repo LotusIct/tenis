@@ -1,0 +1,82 @@
+.home-container {
+  max-width: 1100px; /* limita largura máxima para centralizar */
+  margin: 0 auto; /* centraliza horizontalmente */
+  padding: 2rem 1.5rem; /* mais espaço nas laterais */
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 itens por linha */
+  gap: 40px 30px; /* maior espaçamento vertical e horizontal */
+  margin-bottom: 20px;
+  justify-items: center; /* centraliza os cards dentro de cada célula */
+}
+
+.intro-text {
+  text-align: center;
+  margin: 40px 20px;
+  color: #2f4f4f; /* cinza escuro */
+}
+
+.intro-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: var( --color-text);
+}
+
+.intro-text p {
+  font-size: 1.2rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.video-container video {
+  width: 100%;
+  max-height: 700px;
+  object-fit: cover;
+  display: block;
+}
+
+.home-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 itens por linha */
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.logo img {
+  height: 40px; /* ajuste o tamanho que quiser */
+  width: auto;
+  object-fit: contain;
+}
+
+.load-more {
+  display: block;
+  margin: 50px auto 0px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: var(--color-primary); /* verde */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.load-more:hover {
+  background-color:  var(--color-muted); /* verde mais escuro no hover */
+}
