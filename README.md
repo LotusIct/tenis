@@ -1,70 +1,41 @@
-# Getting Started with Create React App
+# Solea
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Projeto conceitual de e-commerce de calçados de Michaela Galbiati. A modernização preserva os 15 nomes e preços ilustrativos do catálogo original, agora com categorias, filtros, detalhe individual, seleção de tamanho, sacola e finalização simulada. Não é uma loja comercial: não há estoque, venda, cobrança, entrega ou coleta de informações.
 
-## Available Scripts
+## Interface
 
-In the project directory, you can run:
+Identidade visual esportiva editorial em tons naturais, verde e contraste lima. As ilustrações vetoriais originais desta versão são variações de uma silhueta gráfica, não fotos nem representações técnicas de produtos reais. Os materiais históricos permanecem no Git e não são usados na experiência nova.
 
-### `npm start`
+| Navegação | Rota |
+| --- | --- |
+| Início | `#/` |
+| Catálogo, 15 modelos com busca, cor e ordenação | `#/colecao` |
+| Três categorias | `#/colecao/urbano`, `#/colecao/movimento`, `#/colecao/essenciais` |
+| Detalhe do produto (15 rotas) | `#/produto/nude-runner` (exemplo) |
+| Sacola | `#/sacola` |
+| Checkout simulado | `#/finalizar` |
+| Guia de tamanhos demonstrativo | `#/guia` |
+| Sobre o projeto | `#/sobre` |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+O roteamento usa hash; os links diretos funcionam com um servidor estático e não dependem de regras de rewrite. A sacola é armazenada localmente no navegador (IDs de modelo, tamanho e quantidade), com dados validados e quantidade limitada. O checkout precisa de consentimento explícito sobre a natureza fictícia e não solicita nome, contato, endereço ou pagamento. Ao concluir, esvazia a sacola local.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Rodar e testar
 
-### `npm test`
+Requer Node e npm; usa as dependências React/CRA já presentes no projeto.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```sh
+npm ci
+npm start
+CI=true npm test -- --watchAll=false --runInBand
+npm run build
+```
 
-### `npm run build`
+A publicação deve usar o diretório `build/`. O app não faz chamadas externas. A versão anterior permanece no histórico.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Arquivos
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- `src/App.js`: navegação, páginas, controles e ilustração SVG.
+- `src/App.css`: identidade visual responsiva e estilos de acessibilidade.
+- `src/soleaCatalog.js`: catálogo, filtros, cálculo e validação da sacola.
+- `src/App.test.js`: testes de filtragem, sacola e interação React.
+- `public/index.html`: metadados em português.
